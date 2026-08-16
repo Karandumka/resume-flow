@@ -138,9 +138,9 @@ ResumeFlow supports:
 
 ## Author
 
-**Manish Joshi**
+**Karan Dumka**
 
 BCA (AI & ML) | Full-Stack Web Developer
 
-GitHub: [@Manishjoshi03](https://github.com/Manishjoshi03)
+GitHub: [@karandumka](https://github.com/karandumka)
 
